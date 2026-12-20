@@ -109,9 +109,9 @@
     <div class="header">
       <a href="#default" class="logo">X<FONT COLOR="white">VELOCITY </font> </a>
       <div class="header-right">
-        <a class="active" href="https://raw.githack.com/Aditya-xcity/XVELOCITY/main/mobile/help-center.html">Home</a>
-        <a href="https://raw.githack.com/Aditya-xcity/XVELOCITY/main/mobile/about.html">About</a>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLScO0aaZGgnM3CUK9ho6m_aLKI_uZyqf12CxvF80oPqxKMXdtQ/viewform?usp=header" target="_blank">Contact</a>
+        <a class="active" id="homeLink" href="../mobile/help-center.html">Home</a>
+        <a id="aboutLink" href="../mobile/about.html">About</a>
+        <a href="https://adityaweb.xyz" target="_blank">Contact</a>
       </div>
     </div>
     <div class="wrapper">
@@ -147,6 +147,13 @@
       <p>Maintained by <strong>Aditya Bhardwaj</strong></p>
       <p>Thanks for visiting the page!</p>
     </footer>
+    <script>
+      // arrived from the desktop site? then Home/About go back to the desktop pages
+      if (location.search.indexOf("from=desktop") !== -1) {
+        document.getElementById("homeLink").href = "../html/physics.html";
+        document.getElementById("aboutLink").href = "../html/about.html";
+      }
+    </script>
     <script src="js/paragraphs.js"></script>
     <script src="js/script.js"></script>
   </body>
